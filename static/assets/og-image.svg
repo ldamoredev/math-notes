@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="ogtitle ogdesc">
+  <title id="ogtitle">Mathematics Atlas I — Linear Algebra</title>
+  <desc id="ogdesc">Social preview card: a coordinate lattice, a unit square and its transformed parallelogram, an invariant line and a singular-value spectrum, with the atlas name and tagline.</desc>
+  <defs>
+    <pattern id="lattice" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0v34" fill="none" stroke="#333850" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.3" fill="#7A6FE0" opacity=".45"/>
+    </pattern>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7A6FE0" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#0A0B12" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="#0A0B12"/>
+  <rect width="1200" height="630" fill="url(#lattice)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect x="16" y="16" width="1168" height="598" rx="14" fill="none" stroke="#333850" stroke-width="2"/>
+
+  <text x="72" y="112" fill="#9A90F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" font-weight="800" letter-spacing="4.4">PROVED · BUILT · STRESS-TESTED</text>
+  <text x="72" y="196" fill="#ECEAF4" font-family="Inter, system-ui, sans-serif" font-size="62" font-weight="800" letter-spacing="-1.4">Mathematics Atlas I</text>
+  <text x="72" y="256" fill="#DCD8F0" font-family="Inter, system-ui, sans-serif" font-size="38" font-weight="700">Vectors, Spaces, Transformations and Spectra</text>
+  <path d="M72 292h3v56h-3z" fill="#7A6FE0"/>
+  <text x="94" y="320" fill="#B9B5C9" font-family="Inter, system-ui, sans-serif" font-size="25" font-weight="600">Rebuild from scratch the mathematics</text>
+  <text x="94" y="352" fill="#B9B5C9" font-family="Inter, system-ui, sans-serif" font-size="25" font-weight="600">your code already runs on.</text>
+
+  <text x="72" y="432" fill="#86829A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" letter-spacing="2.2">18 BRANCHES · SPECTRA v0 → v16 · EN / ES</text>
+  <text x="72" y="556" fill="#86829A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">ldamoredev.github.io/math-notes</text>
+  <text x="72" y="586" fill="#57C98A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">det = 3.00 · λ = 3.00, 1.00 · σ = 3.65, 0.82 · cond = 4.44</text>
+
+  <!-- Unit square, its image under A = [3 2; 0 1], the invariant line and the spectrum.
+       Origin at (830, 420), one unit = 62 px. -->
+  <g transform="translate(830 420)">
+    <g stroke="#333850" stroke-width="1">
+      <path d="M-124 0h372M-124 -62h372M-124 -124h372M-124 62h372"/>
+      <path d="M-62 -186V93M0 -186V93M62 -186V93M124 -186V93M186 -186V93M248 -186V93"/>
+    </g>
+    <g stroke="#D9A441" stroke-width="1" opacity=".30">
+      <path d="M-124 62 62 -124M-62 62 124 -124M0 62 186 -124M62 62 248 -124M124 62 310 -124"/>
+    </g>
+    <path d="M-134 0H268" stroke="#4A5070" stroke-width="1.6"/>
+    <path d="M0 96V-196" stroke="#4A5070" stroke-width="1.6"/>
+
+    <polygon points="0,0 62,0 62,-62 0,-62" fill="#4FC3D9" fill-opacity=".13" stroke="#4FC3D9" stroke-width="1.4" stroke-dasharray="5 4"/>
+    <polygon points="0,0 186,0 310,-62 124,-62" fill="#D9A441" fill-opacity=".17" stroke="#D9A441" stroke-width="2"/>
+    <text x="150" y="-24" fill="#D9A441" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="700">det = 3.00</text>
+
+    <path d="M-96 -96 118 118" stroke="#57C98A" stroke-width="1.6" stroke-dasharray="7 5"/>
+    <circle cx="62" cy="62" r="6" fill="#57C98A"/>
+    <text x="76" y="88" fill="#57C98A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700">λ₂ = 1</text>
+
+    <path d="M0 0h58" stroke="#4FC3D9" stroke-width="4" stroke-linecap="round"/>
+    <path d="M0 0v-58" stroke="#4FC3D9" stroke-width="4" stroke-linecap="round"/>
+    <path d="M0 0h182" stroke="#D9A441" stroke-width="4" stroke-linecap="round"/>
+    <path d="M0 0 122 -58" stroke="#D9A441" stroke-width="4" stroke-linecap="round"/>
+
+    <g transform="translate(-10 140)">
+      <rect x="0" y="0" width="170" height="10" rx="2" fill="#333850"/>
+      <rect x="0" y="0" width="170" height="10" rx="2" fill="#A87BD6"/>
+      <rect x="0" y="20" width="170" height="10" rx="2" fill="#333850"/>
+      <rect x="0" y="20" width="38" height="10" rx="2" fill="#A87BD6" fill-opacity=".6"/>
+      <text x="182" y="9" fill="#B9B5C9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">σ₁ 3.65</text>
+      <text x="182" y="29" fill="#B9B5C9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">σ₂ 0.82</text>
+    </g>
+  </g>
+</svg>

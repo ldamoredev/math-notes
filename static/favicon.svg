@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Mathematics Atlas I — Linear Algebra</title>
+  <desc id="desc">A coordinate lattice with a sheared lattice over it, a basis pair, an invariant diagonal and a two-bar spectrum.</desc>
+  <rect x="3" y="3" width="58" height="58" rx="11" fill="#0A0B12" stroke="#333850" stroke-width="2"/>
+  <g stroke="#333850" stroke-width="1">
+    <path d="M10 21h44M10 32h44M10 43h44M21 10v44M32 10v44M43 10v44"/>
+  </g>
+  <g stroke="#7A6FE0" stroke-width="1" opacity=".55">
+    <path d="M10 43 32 21M21 54 43 32M21 10 54 43"/>
+  </g>
+  <path d="M14 47h20" stroke="#4FC3D9" stroke-width="3" stroke-linecap="round"/>
+  <path d="M14 47 26 35" stroke="#4FC3D9" stroke-width="3" stroke-linecap="round"/>
+  <path d="M14 47 45 16" stroke="#57C98A" stroke-width="2" stroke-dasharray="4 3" stroke-linecap="round"/>
+  <g stroke="#D9A441" stroke-width="3" stroke-linecap="round">
+    <path d="M40 54v-9M47 54v-16"/>
+  </g>
+  <circle cx="14" cy="47" r="2.6" fill="#DCD8F0"/>
+</svg>
